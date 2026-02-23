@@ -47,3 +47,12 @@
 |11
 8+|Control
 |===
+
+* *Descramble* descrambles the returned sector in line with the DVD/BD specifications. CDs cannot be descrambled when reading raw and the command will fail.
+* *FUA* enables Force Unit Access, bypassing the drive's buffer and forcing it to read from the disc.
+* *Raw Addressing* enables reading via MSF (CD) or PSN (DVD/BD) addresses instead of LBAs.
+* *Disc Type* must be set to 0 for CDs, 1 for DVDs and 2 for BDs.
+* *C2* enables C2 error reporting for CDs. The command will fail if this is set for DVDs/BDs.
+* *Sub-channels* enables returning subchannels for CDs. A value of 1 will return raw P-W subchannels, while a value of 2 will return SubQ only. The command will fail if this is set for DVDs/BDs.
+
+A total of 2352 bytes (plus C2 errors and subchannels) will be returned for CDs. A total of 2064 bytes will be returned for DVDs. A total of 2072 bytes will be returned for BDs.
