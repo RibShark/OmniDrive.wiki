@@ -1,0 +1,49 @@
+== READ DISC RAW (C0h) ==
+[cols="1,1,1,1,1,1,1,1,1"]
+|===
+|
+^|7
+^|6
+^|5
+^|4
+^|3
+^|2
+^|1
+^|0
+
+|0
+8+^|Operation Code (C0h)
+
+|1
+3+^|Restricted
+|Descramble
+|FUA
+|Raw Addressing
+2+|Disc Type
+
+|2
+8.4+|Logical Block Address / MSF / PSN
+
+|3
+
+|4
+
+|5
+
+|6
+8.4+|Transfer Length
+
+|7
+
+|8
+
+|9
+
+|10
+5+|Reserved
+|C2
+2+|Sub-Channels
+
+|11
+8+|Control
+|===
