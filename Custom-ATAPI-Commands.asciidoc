@@ -55,4 +55,4 @@
 * *C2* enables C2 error reporting for CDs. The command will fail if this is set for DVDs/BDs.
 * *Sub-channels* enables returning subchannels for CDs. A value of 1 will return raw P-W subchannels, while a value of 2 will return SubQ only. The command will fail if this is set for DVDs/BDs.
 
-A total of 2352 bytes (plus C2 errors and subchannels) will be returned for CDs. A total of 2064 bytes will be returned for DVDs. A total of 2072 bytes will be returned for BDs.
+A total of 2352 bytes (plus C2 errors and subchannels) will be returned for CDs. A total of 2064 bytes will be returned for DVDs. A total of 2070 bytes will be returned for BDs.
